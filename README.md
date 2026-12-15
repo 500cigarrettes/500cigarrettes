@@ -43,3 +43,4 @@ $${\color{#ff0095}\textbf{⏔⏔꒰ྀི১ ───────────�
 ![](<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/f2b719d5-8d62-4f10-9abd-65a4ab928728" />)
 
 
+<img width="271" height="244" alt="Untitled30_20261215205402" src="https://github.com/user-attachments/assets/175ac8ec-2cea-42d9-8226-283f08bcb45d" />
