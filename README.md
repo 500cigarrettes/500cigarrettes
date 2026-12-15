@@ -16,7 +16,9 @@ $${\color{#ff0095}\textbf{ ꒰ྀི⏔⏔⏔ ꒰ ᧔}}$$![au](https://komarev.c
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=195&color=FFE961D1&width=435&lines=.;.;.;.;Dude+.+She's+Just;Not+into+%E2%94%80%E2%94%80%E2%94%80+youuuuuuu+...;.;So+move+onnn+..;move+on+...;She's+just+not+into+you+..+;Come+on+you+gotta+move+on+.;move+on+%2C+shes+just+not+%E2%94%80%E2%94%80%E2%94%80" alt="Typing SVG"/></a></p>
 $${\color{#ff0095}\textbf{꒰ྀི ── ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔ ── ꒱ིྀ}}$$
+
 <img width="334" height="307" alt="image" src="https://github.com/user-attachments/assets/8cf4808b-2548-427d-b89a-1245d9950ca9" /> 
+
 $${\color{#ff0095}\textbf{⏔⏔꒰ྀི১ ────────────────── ໒꒱ིྀ⏔⏔}}$$
  </td> </tr> </table></div>
 
