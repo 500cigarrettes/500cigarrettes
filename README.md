@@ -7,13 +7,11 @@
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p>
   
- ꒰ྀི⏔⏔⏔ ꒰ ᧔ ![au](https://komarev.com/ghpvc/?username=500cigarrettes&label=MEDICAMENTS&color=ff0095) ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
+$${\color{#ff0095}\textbf{ ꒰ྀི⏔⏔⏔ ꒰ ᧔}}$$![au](https://komarev.com/ghpvc/?username=500cigarrettes&label=MEDICAMENTS&color=ff0095)$${\color{#ff0095}\textbf{ ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ}}$$
   
   <img width="535" height="775" alt="Untitled30_20261215151604" src="https://github.com/user-attachments/assets/f938ac93-02d0-4844-ab9d-6aea5dfd13f3"
-  /> ⏔⏔꒰ྀི১ ────────────────── ໒꒱ིྀ⏔⏔</p> </td>
+  /> $${\color{#ff0095}\textbf{⏔⏔꒰ྀི১ ────────────────── ໒꒱ིྀ⏔⏔}}$$</p> </td>
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=200&color=FF0095D1&repeat=true&width=435&lines=You+called+her+a+***%3F;Because+she+said+%22no%3F%3F%22;Buddy+youre+letting+all+your+%E2%94%80%E2%94%80;Fragile+masculinity+show+.;I+mean+%2C+oh+my+!+shes+just+not+.+%E2%94%80%E2%94%80;INTO+YOUUUUUUUU+.++!;No+matter+how+much+your+eyes+precipitate;You+could+buy+her+a+drink+but+she+.+%E2%94%80%E2%94%80;Doesent+have+to+reciprocate+.+!;If+you+pay+for+the+date+%2C+%E2%94%80%E2%94%80;She+doesent+have+to+stay+late+!;You+gotta+move+ON+." alt="Typing SVG" /></a>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=195&color=FFE961D1&width=435&lines=.;.;.;.;Dude+.+She's+Just;Not+into+%E2%94%80%E2%94%80%E2%94%80+youuuuuuu+...;.;So+move+onnn+..;move+on+...;She's+just+not+into+you+..+;Come+on+you+gotta+move+on+.;move+on+%2C+shes+just+not+%E2%94%80%E2%94%80%E2%94%80" alt="Typing SVG" /></a></p> </td> </tr> </table></div>
-
-$${\color{#ff0095}\textbf{ ꒰ྀི⏔⏔⏔ ꒰ ᧔}}$$
