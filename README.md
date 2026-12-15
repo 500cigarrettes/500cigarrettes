@@ -27,6 +27,9 @@ $${\color{#ff0095}\textbf{⏔⏔꒰ྀི১ ───────────�
 
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p>  <img width="271" height="244" alt="Untitled30_20261215205402" src="https://github.com/user-attachments/assets/175ac8ec-2cea-42d9-8226-283f08bcb45d" /> </p> </td>
 
+<img width="222" height="38" alt="image" src="https://github.com/user-attachments/assets/f31ba996-d87a-486e-bcd2-024b2c6d0367" />
+
+
 $${\color{#ff0095}\textbf{꒰ྀི⏔⏔⏔ ꒰ྀི𝙄 𝙇𝙊𝙑𝙀 𝙈𝙀𝘿𝙎 𝟏!𝟏𝟏!!}}$$
 
 $${\color{#ff0095}\textbf{꒰ ꒰ྀི⏔ ᧔𝘿𝙊𝙉𝙏 𝘽𝙀 𝙎𝘼𝘿 𝙏𝙃𝙊𝙈𝘼𝙎 , 𝙊𝙃 𝙏𝘼𝙆𝙀 𝙔𝙊𝙐𝙍 𝙈𝙀𝘿𝙎 𝙏𝙃𝙊𝙈𝘼𝙎 !}}$$
