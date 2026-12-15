@@ -14,20 +14,7 @@ $${\color{#ff0095}\textbf{ ꒰ྀི⏔⏔⏔ ꒰ ᧔}}$$![au](https://komarev.c
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=200&color=FF0095D1&repeat=true&width=435&lines=You+called+her+a+***%3F;Because+she+said+%22no%3F%3F%22;Buddy+youre+letting+all+your+%E2%94%80%E2%94%80;Fragile+masculinity+show+.;I+mean+%2C+oh+my+!+shes+just+not+.+%E2%94%80%E2%94%80;INTO+YOUUUUUUUU+.++!;No+matter+how+much+your+eyes+precipitate;You+could+buy+her+a+drink+but+she+.+%E2%94%80%E2%94%80;Doesent+have+to+reciprocate+.+!;If+you+pay+for+the+date+%2C+%E2%94%80%E2%94%80;She+doesent+have+to+stay+late+!;You+gotta+move+ON+." alt="Typing SVG" /></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=195&color=FFE961D1&width=435&lines=.;.;.;.;Dude+.+She's+Just;Not+into+%E2%94%80%E2%94%80%E2%94%80+youuuuuuu+...;.;So+move+onnn+..;move+on+...;She's+just+not+into+you+..+;Come+on+you+gotta+move+on+.;move+on+%2C+shes+just+not+%E2%94%80%E2%94%80%E2%94%80" alt="Typing SVG"/></a></p> ![](https://adriansblinkiecollection.neocities.org/a81.gif)
-![](https://adriansblinkiecollection.neocities.org/b2.gif)
-![](https://adriansblinkiecollection.neocities.org/a11.gif)
-![](https://adriansblinkiecollection.neocities.org/a40.gif)
-![](https://adriansblinkiecollection.neocities.org/g27.gif)
-![](https://adriansblinkiecollection.neocities.org/g17.gif)
-![](https://adriansblinkiecollection.neocities.org/g7.gif)
-![](https://adriansblinkiecollection.neocities.org/k11.gif)
-![](https://adriansblinkiecollection.neocities.org/)
-![](https://adriansblinkiecollection.neocities.org/s4.gif)
-![](https://adriansblinkiecollection.neocities.org/x3.gif)
-![](https://adriansblinkiecollection.neocities.org/54.gif)
-![](https://adriansblinkiecollection.neocities.org/z18.gif)
-![](https://adriansblinkiecollection.neocities.org/z15.gif) </td> </tr> </table></div>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1500&pause=195&color=FFE961D1&width=435&lines=.;.;.;.;Dude+.+She's+Just;Not+into+%E2%94%80%E2%94%80%E2%94%80+youuuuuuu+...;.;So+move+onnn+..;move+on+...;She's+just+not+into+you+..+;Come+on+you+gotta+move+on+.;move+on+%2C+shes+just+not+%E2%94%80%E2%94%80%E2%94%80" alt="Typing SVG"/></a></p> here you idiot </td> </tr> </table></div>
 
 
 
