@@ -8,4 +8,4 @@
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <img width="535" height="775" alt="Untitled30_20261215151604" src="https://github.com/user-attachments/assets/f938ac93-02d0-4844-ab9d-6aea5dfd13f3" /></p> </td>
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> The text pictures whatever u want paste it in here </p> </td> </tr> </table></div>
 
-![ANYTHING HERE](https://komarev.com/ghpvc/?username=500cigarrettes&label=୭+𝐌𝐄𝐃𝐒+୭ৎ&color=ff0095)
+![ANYTHING HERE](https://komarev.com/ghpvc/?username=500cigarrettes&label=MEDICAMENTS+୭ৎ&color=ff0095)
