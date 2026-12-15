@@ -10,6 +10,6 @@
  ꒰ྀི⏔⏔⏔ ꒰ ᧔ ![au](https://komarev.com/ghpvc/?username=500cigarrettes&label=MEDICAMENTS&color=ff0095) ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
   
   <img width="535" height="775" alt="Untitled30_20261215151604" src="https://github.com/user-attachments/assets/f938ac93-02d0-4844-ab9d-6aea5dfd13f3"
-  /> ꒰ྀི১ ────────────────── ໒꒱ིྀ</p> </td>
+  /> ⏔⏔꒰ྀི১ ────────────────── ໒꒱ིྀ⏔⏔</p> </td>
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> The text pictures whatever u want paste it in here </p> </td> </tr> </table></div>
