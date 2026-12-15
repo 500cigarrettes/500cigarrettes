@@ -26,8 +26,8 @@ $${\color{#ff0095}\textbf{⏔⏔꒰ྀི১ ───────────�
 
 
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p>  <img width="271" height="244" alt="Untitled30_20261215205402" src="https://github.com/user-attachments/assets/175ac8ec-2cea-42d9-8226-283f08bcb45d" /> </p> </td>
-  
-$${\color{#ff0095}\textbf{꒰ ᧔𝙊𝙃𝙃 𝙍𝙀𝙇𝘼𝙓𝙓 𝙕𝙀𝙆𝙀𝙍𝙔𝙔𝙔 𝙮𝙤𝙪𝙧𝙚 𝙟𝙪𝙨𝙩 𝙤𝙫𝙚𝙧𝙩𝙝𝙞𝙣𝙠𝙞𝙣𝙜 ^_^ .}}$$
+
+  $${\color{#ff0095}\textbf{꒰ ᧔𝙊𝙃𝙃 𝙍𝙀𝙇𝘼𝙓𝙓 𝙕𝙀𝙆𝙀𝙍𝙔𝙔𝙔 𝙮𝙤𝙪𝙧𝙚 𝙟𝙪𝙨𝙩 𝙤𝙫𝙚𝙧𝙩𝙝𝙞𝙣𝙠𝙞𝙣𝙜 ^_^ .}$$
   
  ꒰ྀི𝙋𝙊𝙊𝙍 𝙇𝙄𝙏𝙏𝙇𝙀 𝙁𝙇𝙊𝙒𝙀𝙍 ,, 𝙮𝙤𝙪 𝙬𝙖𝙣𝙩 𝙨𝙚𝙚𝙙𝙨 , .?
 
