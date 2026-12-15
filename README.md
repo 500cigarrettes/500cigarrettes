@@ -49,3 +49,5 @@ $${\color{#ff0095}\textbf{꒰ ꒰ྀི⏔ ᧔𝘿𝙊𝙉𝙏 𝘽𝙀 𝙎𝘼
 ![](https://camo.githubusercontent.com/509433d98ebd768d6c8fd08e0f4255112f679e4b0982e3d80c120167c298fcff/68747470733a2f2f66696c65732e636174626f782e6d6f652f6f31353637642e676966)
 ![](<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/f2b719d5-8d62-4f10-9abd-65a4ab928728" />)
 
+<img width="500" height="23" alt="image" src="https://github.com/user-attachments/assets/7fa9625f-3b33-4688-8898-606609cfef9b" />
+
