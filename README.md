@@ -21,3 +21,10 @@ $${\color{#ff0095}\textbf{ ꒰ྀི⏔⏔⏔ ꒰ ᧔}}$$![au](https://komarev.c
 ![](https://adriansblinkiecollection.neocities.org/a11.gif)
 ![](https://adriansblinkiecollection.neocities.org/a40.gif)
 ![](https://adriansblinkiecollection.neocities.org/g27.gif)
+![](https://adriansblinkiecollection.neocities.org/g17.gif)
+![](https://adriansblinkiecollection.neocities.org/g7.gif)
+![](https://adriansblinkiecollection.neocities.org/k11.gif)
+![](https://adriansblinkiecollection.neocities.org/)
+![](https://adriansblinkiecollection.neocities.org/s4.gif)
+![](https://adriansblinkiecollection.neocities.org/x3.gif)
+
